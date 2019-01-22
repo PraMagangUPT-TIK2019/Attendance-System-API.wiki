@@ -1,2 +1,2 @@
-ERD Presensi 
-![](https://i.imgur.com/Aql8aV5.jpg)
+## ERD Presensi
+![](https://i.imgur.com/36SAfpR.png)
